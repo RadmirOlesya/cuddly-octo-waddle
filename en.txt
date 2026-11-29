@@ -526,7 +526,10 @@ Monsters/Knott_special_rare=Chimblickle
 Monsters/Knott_special_rare_bio=Chimblickle bio
 
 Monsters/Monster_handmond=Handmond
-Monsters/Monster_handmond_bio=Handmond bio
+Monsters/Monster_handmond_bio=Air organ - is a creature, with a high status in the monster world. All monsters knowing about his existence, respects him. Having no arms or legs never made him upset. "Actually there are a more advantages of being limbless." he says. Despite lack of arms, he still has handbreadths. They are connected the same way as all his body parts are. Because of its enchanted heart. They can produce organ like sounds for the same reason. Though they get that ability only 2 days after developing their second lung. Note: He doesn't like it when monsters mistake his stomach for a potato.
+
+Monsters/Monster_handmond_rare=Rare Handmond
+Monsters/Monster_handmond_rare_bio=Rare Air Organ, wait, isn't it "Rare Handmond"? Whatever. - is a RARE creature that is just more special than the Common Handmond (Air Organ). Its stomach is now a tomato! It still doesn't like it when monsters mistake its tomato for a potato, because they've gotten so used to the Common Handmond. Now that it has a chip in its brain, it can produce more sounds than just piano noises! It can make sounds similar to a monster like Mammott, OR just straight-up synth noises too! There is a theory that when the chip malfunctions, the monster itself malfunctions too.
 
 Monsters/Monster_whimstlop=Whimstlop
 Monsters/Monster_whimstlop_bio=The inner machinations of the Whimstlop are an enigma. What's seen on the outside of this passive monster is merely a suit of armor, with its "helmet" portion enlarged by the wielding of discarded armor from its youth. Its organic aspects lie beneath its metallic sheathing, with the only visible parts being a singular eye (it lost the other one) and two twig-like legs (surprisingly strong given the burden of lifting its armor). Depending on its environment, a Whimstlop can don an armor of a different material to fit its current needs. Sometimes they work as part-time leafblowers, expelling much of the dirt and grime its other monster pals bring in.
