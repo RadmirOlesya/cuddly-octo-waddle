@@ -149,6 +149,7 @@ Monsters/Monster_theremind diamonds=80 psychic 14400 10 coins=1@120@coins=90 Mag
 Monsters/Monster_theremind_meduza diamonds=10 psychic 14400 10 coins=1@120@coins=90 Magical theremind,theremind 6 0
 
 Monsters/Monster_handmond coins=10000 organ 14400 10 coins=1@120@coins=90 Lost handmond,handmond 6 0
+Monsters/Monster_handmond_rare diamonds=20000 organ 14400 10 coins=1@120@coins=90 Lost handmond_rare,handmond_rare 6 0
 Monsters/Monster_whimstlop diamonds=150 organ@air@earth 14400 10 coins=1@120@coins=90 Lost whimstlop,whimstlop 6 0
 Monsters/Monster_whimstlop_meduza diamonds=10 organ@air@earth 14400 10 coins=1@120@coins=90 Lost whimstlop,whimstlop 6 0
 
