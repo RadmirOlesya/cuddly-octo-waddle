@@ -222,9 +222,10 @@ Decoration/Decoration_sign_empty_bio=<ref>SignBio
 Decoration/Decoration_sign_bone_bio=<ref>SignBio
 
 Monsters/Monster_tannout_undof=Tannout
-Monsters/Monster_tannout_undof_bio=Tannout bio
+Monsters/Monster_tannout_undof_bio=If there were ever a contest for the "Ultimate Pseudo-Mimicry-ator," the Tannout would undoubtedly take home the gold! As jarring as it might seem at first glance, Tannouts have never actually lived in the water, nor have they ever dived deeper than two meters. So, why do these pseudo-fish have flippers and gill-like speakers?
+The truth is, Tannouts are mostly found in fairly damp environments, where rain constantly pours and puddles squelch underfoot. To comfortably survive in such an... "evergreen" habitat, they had to grow these moisture-resistant speakers (along with flippers for stability). As for their iridescent coloration, that’s an entirely separate trait, one that developed not from the climate, but from living on Candy Island! Better yet, these shifting colors reflect the Monster's current mood, mesmerizing all the Island's inhabitants.
 Monsters/Monster_tannout_rare_undof=Rare Tannout
-Monsters/Monster_tannout_rare_undof_bio=Rare Tannout bio
+Monsters/Monster_tannout_rare_undof_bio=Uh-huh, so this time around it's... Aha... Got it. The Rare Tannout is, perhaps, the complete opposite of its common cousins. While common Tannouts stick to the surface of the Marshes and rarely wade into ponds deeper than their bellies, the Rare ones spend almost all their time underwater. More advanced speakers and an abundance of fins allow them to boldly swim along the very bottom without fear of losing their colorful skin. The Rare Tannout's diet is also worth mentioning. They feed mainly on leaves and sour sweets. This is precisely what caused their "flippers" to become iridescent instead of their bodies. Wait, what?.. I have to mention that too? Ew... Due to growing two extra arm-like limbs, Rare Tannouts have become much closer to the so-called "Human-esque Monsters," a group that includes the likes of Jodel. If only it were that simple... Because of the unique structure of their feet, these Rare pseudo-fish actually grow fingernails. Sure, they help them navigate the water much better, but the sight itself is, admittedly, rather unpleasant.
 
 Monsters/Monster_eyesing_undof=Eyesing
 Monsters/Monster_eyesing_undof_bio=Eyesing bio
