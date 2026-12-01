@@ -181,6 +181,7 @@ Monsters/Knott_special_rare diamonds=2000 knottshurr 0 10000000 diamonds=5,stars
 
 Monsters/Monster_maulch coins=25000 electricity 0 10000000 diamonds=1,stars=1,stars=1@43200@diamonds=2,stars=2,stars=1 Supernatural ,maulch 0 3
 
+Monsters/Monster_blipsqueak coins=26000 electricity 0 10000000 diamonds=1,stars=1,stars=1@43200@diamonds=2,stars=2,stars=1 Supernatural ,blipsqueak 0 3
 
 Monsters/Monster_poewk coins=10000 electricity 0 10000000 diamonds=1,stars=1,stars=1@43200@diamonds=2,stars=2,stars=1 Supernatural ,poewk 0 3
 
