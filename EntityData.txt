@@ -181,6 +181,7 @@ Monsters/Knott_special_rare diamonds=2000 knottshurr 0 10000000 diamonds=5,stars
 
 Monsters/Monster_maulch coins=25000 electricity 0 10000000 diamonds=1,stars=1,stars=1@43200@diamonds=2,stars=2,stars=1 Supernatural ,maulch 0 3
 
+
 Monsters/Monster_poewk coins=10000 electricity 0 10000000 diamonds=1,stars=1,stars=1@43200@diamonds=2,stars=2,stars=1 Supernatural ,poewk 0 3
 
 Monsters/Monster_pixolotl coins=10000 electricity 0 10000000 diamonds=1,stars=1,stars=1@43200@diamonds=2,stars=2,stars=1 Supernatural ,pixolotl 0 3
@@ -496,6 +497,8 @@ Monsters/Monster_cranile_rare diamonds=280 cold@bone 28800 15 coins=1@80@coins=1
 Monsters/Monster_rozele diamonds=120 S2@organ 28700 12 coins=1@80@coins=90 Lost rozele,rozele 4 0
 
 Monsters/Monster_sakurra diamonds=240 cold@fire@organ 28800 16 coins=1@80@coins=90 Lost sakurra,sakurra 4 0
+
+Monsters/Monster_banjaw diamonds=100 water@fire@bone 22800 16 coins=1@80@coins=90 Magical banjaw,banjaw 4 0
 
 Monsters/Monster_banno_new diamonds=100 air@water@faerie 46800 30 coins=1@72@coins=260 Magical banno,banno 6 0
 
