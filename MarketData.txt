@@ -413,11 +413,18 @@ Monsters/Monster_clamble
 Monsters/Monster_shellbeat
 Monsters/Monster_cranile Vortex=2
 Monsters/Monster_synthfly Vortex=1
+Monsters/Monster_sakurra Vortex=1
+Monsters/Monster_banjaw
 Monsters/Monster_schmoochle
 Monsters/Monster_plixie diamonds=5000
 Monsters/Monster_reebro
 Monsters/Monster_wheezel
 Monsters/Monster_knurv
+Monsters/Monster_blipsqueak
+-
+monster_rares:
+Monsters/Monster_shellbeat_rare
+Monsters/Monster_handmond_rare
 -
 decorations:
 Decoration/Decoration_test
