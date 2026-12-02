@@ -306,6 +306,9 @@ Monsters/Monster_banjaw_bio=Banjaw's principle tendon is 37 times stretchier tha
 Monsters/Monster_rozele=Rozele
 Monsters/Monster_rozele_bio=Rozele bio.
 
+Monsters/Monster_gloptic=Gloptic
+Monsters/Monster_gloptic_bio=Gazing into the chromatic depths of Gloptic's eye will hypnotize suggestible Monsters in a harp-beat! Once under the mucky Monster's spell, their target begins to experience a wide range of delightful visions known as Gloptical Illoozions. While harmless, Gloptical Illoozions are infamous for causing chronic brain-itch.
+
 Monsters/Monster_sakurra=Sakurra
 Monsters/Monster_sakurra_bio=Is that a Bowgart? Here? No— it’s the Sakurra! Often confused for a Bowgart, the Sakurra is actually a distant cousin of the Bowgart! Unlike the Bowgart, however, the Sakurra doesn’t produce its own instrument. Instead, it hand-crafts it from the highest quality trees that are able to grow on such a horrendous landscape.
 
