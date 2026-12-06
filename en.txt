@@ -93,6 +93,8 @@ Monsters/Monster_fluoress=Fluoress
 Monsters/Monster_fluoress_bio=A fluoress may seem dim and dull, but that's just a facade. When in song with fellow monsters, Fluoress happily prods its dress of Fluorophyll, lighting up the darkness. While the reason for this strange reaction, as well as the origins of Fluorophyll, are quite a mystery, Fluoress gently reminds that one need not understand to appreciate. 
 Monsters/Monster_theremind=Theremind
 Monsters/Monster_theremind_bio=A theremind's rubbery brain may cause some alarm to those inexperienced in monster biology. I mean, it's out in the open for all to see! However, rest assured, a theremind's noodle is well-protected by a thick outer skin, which protects it from all sorts of tumbles and falls. It's not like they walk often anyways, it's far more efficient to simply float about!
+Monsters/Monster_theremind_rare=Rare Theremind
+Monsters/Monster_theremind_rare_bio=Science tells us that one day, we might be able to shed our physical forms and exist solely in our minds... but Rare Theremind may have gotten a little 'ahead' of itself. The well-intentioned but overly-ambitious Rare of this species attempted to speed up its evolution, outgrow its body, and live via astral projection. This endeavor was only half-successful, and the Monster was forced to resume occupancy of its former body with a little help from some Magical reanimation. A lesson to us all to exercise both our minds and our bodies. It would make sense why the monster has its toes changed 3 times.. oww.
 Monsters/Monster_flootfly=Floot Fly
 Monsters/Monster_flootfly_bio=The mystical Floot Fly is one of the most common monsters to stumble upon throughout the Lost Landscapes, as it's one of the friendliest monsters around! Floot-Flies love to throw tea parties in the most bizarre locations too! Invites to a tea party are always revered and accepted gleefully, as it's a great place to socialize and gossip!
 Monsters/Monster_clackula=Clackula
@@ -572,6 +574,8 @@ Monsters/Monster_noggin_meduza_bio=Noggin bio
 
 Monsters/Monster_theremind_meduza=<ref>Monsters/Monster_theremind
 Monsters/Monster_theremind_meduza_bio=A theremind's rubbery brain may cause some alarm to those inexperienced in monster biology. I mean, it's out in the open for all to see! However, rest assured, a theremind's noodle is well-protected by a thick outer skin, which protects it from all sorts of tumbles and falls. It's not like they walk often anyways, it's far more efficient to simply float about!
+Monsters/Monster_theremind_rare_meduza=<ref>Monsters/Monster_theremind_rare
+Monsters/Monster_theremind_rare_meduza_bio=<ref>Monsters/Monster_theremind_rare_bio
 
 Monsters/Monster_sox=Sox
 Monsters/Monster_sox_bio=After having finally met the common class of monsters first-hand, Sox's life has been forever changed. Now, rather than playing solemn bluesy tunes in the vast nothingness of the Pocket Dimension, Sox is free to play its melodies for the entire Lost World! Publicity isn't easy, however, as it still sometimes needs to dispel rumors of a supposed 'true sound' the Sox makes.
