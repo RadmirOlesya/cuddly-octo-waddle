@@ -426,6 +426,11 @@ Monsters/Monster_blipsqueak
 monster_rares:
 Monsters/Monster_shellbeat_rare
 Monsters/Monster_handmond_rare
+Monsters/Monster_whimstlop_rare
+Monsters/Monster_oaktopus_rare diamonds=200
+Monsters/Monster_clamble_rare
+Monsters/Monster_boskus_rare
+Monsters/Monster_theremind_rare
 -
 decorations:
 Decoration/Decoration_test
