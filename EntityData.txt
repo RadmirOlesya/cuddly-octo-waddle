@@ -159,6 +159,8 @@ Monsters/Monster_handmond coins=10000 organ 14400 10 coins=1@120@coins=90 Lost h
 Monsters/Monster_handmond_rare diamonds=20000 organ 14400 10 coins=1@120@coins=90 Lost handmond_rare,handmond_rare 6 0
 Monsters/Monster_whimstlop diamonds=150 organ@air@earth 14400 10 coins=1@120@coins=90 Lost whimstlop,whimstlop 6 0
 Monsters/Monster_whimstlop_meduza diamonds=10 organ@air@earth 14400 10 coins=1@120@coins=90 Lost whimstlop,whimstlop 6 0
+Monsters/Monster_whimstlop_rare diamonds=300 organ@air@earth 14400 10 coins=1@120@coins=90 Lost whimstlop_rare,whimstlop_rare 6 0
+Monsters/Monster_whimstlop_rare_meduza diamonds=20 organ@air@earth 14400 10 coins=1@120@coins=90 Lost whimstlop_rare,whimstlop_rare 6 0
 
 
 Monsters/Knott_1 diamonds=2000 knottshurr 0 10000000 diamonds=2,stars=10@43200@diamonds=2,stars=10 Lost ,Knott_1 0 0
