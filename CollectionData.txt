@@ -148,6 +148,7 @@ Monsters/Monster_sakurra
 Monsters/Monster_schmoochle
 Monsters/Monster_plixie
 Monsters/Monster_reebro
+Monsters/Monster_reebro_rare
 Monsters/Monster_wheezel
 Monsters/Monster_knurv
 ;
