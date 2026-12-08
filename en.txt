@@ -365,6 +365,8 @@ Monsters/Monster_bisonorus=Bisonorus
 Monsters/Monster_bisonorus_bio=	It takes TWO to tango, and in this case it takes TWO to sing as well. Together since birth, these Fire Monsters have a great knack for communication (usually one telling the other what TWO do). With the diminutive Emperor Bisonorus atop the burly Standard Bisonorus, they are unstoppably fearless - except that one time when the latter had to crisis-manage the former's dignity after an unusual wardrobe malfunction involving some possibly imaginary clothes. With each supporting the other, they always seem to have can-TWO attitudes.
 Monsters/Monster_shellbeat=Shellbeat
 Monsters/Monster_shellbeat_bio=Shellbeats are naturally shy and like to keep hidden away in their shells. When they are woken up by their neighbors' loud singing they tend to loosen up, come out of their shell, and play along as best they can with their aquatic drum set. Shellbeats have gotten pretty good at playing lately.
+Monsters/Monster_shellbeat_rare=Rare Shellbeat
+Monsters/Monster_shellbeat_rare_bio=Finally, the Rare Shellbeat has been revealed! This especially bashful being only emerges once in a blue moon, so great care must be taken to make sure it feels welcome among its fellow Monsters. Once it's settled in a jam session, the Rare Shellbeat has been known to produce pearls of exceptional quality from its unique shell, which it gives away as presents! This curious Quad-Element often contemplates the nature of the Monster World, and the possibility of alternate universes. If it's learned anything, it has so far decided to keep the secrets to itself.
 
 #MARSH FANMADES#
 Monsters/Monster_likho=Yap
