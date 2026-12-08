@@ -429,6 +429,7 @@ Monsters/Monster_oaktopus_rare diamonds=200
 Monsters/Monster_clamble_rare
 Monsters/Monster_boskus_rare
 Monsters/Monster_theremind_rare
+Monsters/Monster_reebro_rare
 -
 decorations:
 Decoration/Decoration_test
