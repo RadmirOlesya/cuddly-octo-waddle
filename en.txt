@@ -427,6 +427,8 @@ Monsters/Monster_knurv_rock_bio=Use some resources to carve and polish this spec
 
 Monsters/Monster_reebro=Reebro
 Monsters/Monster_reebro_bio=Of all the creatures known in the multiverse, the Reebro is right up there with the strangest. Little more than an oversized brain to begin with, this Ethereal beast develops a mechanical body using its instinctual technological know-how. The Reebro, or simply 'Bro' as it is affectionately called by its fellow Monsters, is a laid-back character who lives for fun and has the scoop on all the latest trends. It's always willing to assist others with their 'Mech'-nical difficulties - even if its go-to solution is to 'turn it off and then turn it on again.
+Monsters/Monster_reebro_rare=Rare Reebro
+Monsters/Monster_reebro_rare_bio=Rare Reebro bio.
 
 Monsters/Monster_wubbox_undof=Wubbox
 Monsters/Monster_wubbox_undof_bio=One day as the monsters were tunneling underground, they stumbled upon an immense underground vault containing several of the mysterious objects known as the Wubbox. Very little is known of their origin or purpose, save a few observations:\n\nSample analysis of the box's exterior indicates that it shares traits with every known monster species - in fact, it even has specialized compartments with an otherworldy shrinking technology. The box is also imbued with an elemental energy unfamiliar to those on the surface - a shocking discovery, to say the least.\n\nGather some intrepid monster volunteers and see what happens when you 'box' them!
