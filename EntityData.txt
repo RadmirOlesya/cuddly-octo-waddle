@@ -124,6 +124,7 @@ Monsters/Monster_percFrog diamonds=150 water@earth@faerie 10 0 coins=1@72@coins=
 
 Monsters/Monster_arackulele diamonds=6000 mech@shadow 10 100 coins=2@72@coins=1000 Ethereal arackulele,arackulele 0 0
 Monsters/Monster_reebro diamonds=4000 mech 10 100 coins=2@72@coins=1000 Ethereal reebro,reebro 0 0
+Monsters/Monster_reebro_rare diamonds=8000 mech 10 100 coins=2@72@coins=1000 Ethereal reebro_rare,reebro_rare 0 0
 
 Monsters/Monster_sox diamonds=250 crystal@plasma 10 100 coins=2@72@coins=1000 Ethereal sox,sox 0 0
 Monsters/Monster_sox_meduza diamonds=10 crystal@plasma 10 100 coins=2@72@coins=1000 Ethereal sox,sox 0 0
