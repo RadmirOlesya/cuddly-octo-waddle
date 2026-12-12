@@ -1,1 +1,3 @@
 TLLPSX27
+
+knott_3_rare entity Monsters/knott_3_rare
