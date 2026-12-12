@@ -428,6 +428,8 @@ Monsters/Monster_whimstlop_rare
 Monsters/Monster_oaktopus_rare diamonds=200
 Monsters/Monster_clamble_rare
 Monsters/Monster_boskus_rare
+Monsters/Monster_synthfly_rare Vortex=2
+Monsters/Monster_cranile_rare Vortex=4
 Monsters/Monster_theremind_rare
 Monsters/Monster_reebro_rare
 -
