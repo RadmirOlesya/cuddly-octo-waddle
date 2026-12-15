@@ -4,6 +4,7 @@ Raw Zebra - rawzebra
 <Title>str_credits_main
 YourLocalMoon - account is deleted.
 Radmir - radmircamera
+Clavi E. Gnat - clavignat
 
 <Title>str_credits_art
 AstralMSM - astralmsm
@@ -33,7 +34,7 @@ Loohcas - ???
 JOLLY po - zewiczewcat
 Pizzapeperoni - _pizzapepperoni88_
 Nerxk - nerxk0, nerxk2.0
-егорегорегорегорегорегорегорегорегорегорегорегор
+егорегорегорегорегорегорегорегорегорегорегорегор - ???
 Flipscane - flipsane
 Karrton - karrrtonn_catt
 
