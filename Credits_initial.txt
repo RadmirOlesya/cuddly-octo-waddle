@@ -1,39 +1,39 @@
 <Title>str_credits_msm
-Raw Zebra
+Raw Zebra - rawzebra
 
 <Title>str_credits_main
-YourLocalMoon
-Radmircamera
+YourLocalMoon - account is deleted.
+Radmir - radmircamera
 
 <Title>str_credits_art
-AstralMSM
-Danudaeye
-Skrepmaks
-Gubashlepp
+AstralMSM - astralmsm
+DanUda - danudaeye
+скрэп - skrepmaks
+gубашлёп - gubashlepp
 
 <Title>str_credits_anim
-Hypnoooooo
-Drummi
-T-Amongus
-Radmircamera
+Hypnoooooo - ???
+Drummi - drumidari_29702
+T-Amongus - huggywuggy0802
+Kronl - kronl27_22750
 
 <Title>str_credits_concept
-Danudaeye
-lilsayox3
-mibuxx
+DanUda - danudaeye
+Sayori prime - lilsayox3
+??? - mibuxx
 
 <Title>str_credits_thanks
-Silly Peashooter
-msm.fan
-soykanduru
-MarcelSock
-galliumanimations
-K4L3b
-Loohcas
-Zewic Zewcat
-Pizzapeperoni
-Nerxk
+Silly Peashooter - sillypeashooter, silliestpeashooter
+msm.fan - ???
+soykanduru - ???
+MarcelSock - ???
+Gallium - galliumanimations
+K4L3b - _k4l3b_
+Loohcas - ???
+JOLLY po - zewiczewcat
+Pizzapeperoni - _pizzapepperoni88_
+Nerxk - nerxk0, nerxk2.0
 егорегорегорегорегорегорегорегорегорегорегорегор
-flipsane
-karrrtonn_catt
+Flipscane - flipsane
+Karrton - karrrtonn_catt
 
