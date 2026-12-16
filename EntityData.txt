@@ -209,6 +209,9 @@ Monsters/Monster_wubbox_rare_undof stars=1 electricity 0 10000000 diamonds=2,sta
 Monsters/Monster_wheezel diamonds=30 dream@mythical 0 1000 diamonds=1,stars=1,stars=1@43200@diamonds=2,stars=2,stars=1 Supernatural ,Wheezel 0 3
 Monsters/Monster_wheezel_rock diamonds=30 dream@mythical 0 1000 diamonds=1,stars=1,stars=1@43200@diamonds=2,stars=2,stars=1 Supernatural ,Wheezel 0 3
 
+Monsters/Monster_ziggurab coins=22500 earth@cold@fire 0 1000 coins=5@60@coins=45 Natural ziggurab,ziggurab 0 0
+Monsters/Monster_ziggurab_rare diamonds=30 earth@cold@fire 0 1000 coins=5@60@coins=45 Natural ziggurab_rare,ziggurab_rare 0 0
+
 Monsters/Monster_knurv diamonds=40 dream@mythical 0 1000 diamonds=1,stars=1,stars=1@43200@diamonds=2,stars=2,stars=1 Supernatural ,Wheezel 0 3
 Monsters/Monster_knurv_rock diamonds=40 dream@mythical 0 1000 diamonds=1,stars=1,stars=1@43200@diamonds=2,stars=2,stars=1 Supernatural ,Wheezel 0 3
 
