@@ -429,6 +429,8 @@ Monsters/Monster_whimstlop_rare
 Monsters/Monster_oaktopus_rare diamonds=200
 Monsters/Monster_clamble_rare
 Monsters/Monster_cybop_rare
+Monsters/Monster_blipsqueak_rare
+Monsters/Monster_banjaw_rare
 Monsters/Monster_denchuhs_rare
 Monsters/Monster_ziggurab_rare
 Monsters/Monster_boskus_rare
