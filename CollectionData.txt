@@ -128,9 +128,13 @@ Monsters/Monster_oaktopus_rare
 Monsters/Monster_theremind
 Monsters/Monster_theremind_rare
 Monsters/Monster_denchuhs
+Monsters/Monster_denchuhs_rare
+Monsters/Monster_ziggurab
+Monsters/Monster_ziggurab_rare
 Monsters/Monster_boskus
 Monsters/Monster_boskus_rare
 Monsters/Monster_cybop
+Monsters/Monster_cybop_rare
 Monsters/Monster_clamble
 Monsters/Monster_clamble_rare
 Monsters/Monster_whimstlop
