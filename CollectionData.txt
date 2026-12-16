@@ -146,7 +146,9 @@ Monsters/Monster_cranile_rare
 Monsters/Monster_synthfly
 Monsters/Monster_synthfly_rare
 Monsters/Monster_blipsqueak
+Monsters/Monster_blipsqueak_rare
 Monsters/Monster_banjaw
+Monsters/Monster_banjaw_rare
 Monsters/Monster_gloptic
 Monsters/Monster_sakurra
 Monsters/Monster_schmoochle
