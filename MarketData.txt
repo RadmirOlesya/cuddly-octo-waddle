@@ -408,6 +408,7 @@ Monsters/Monster_boskus
 Monsters/Monster_cybop
 Monsters/Monster_denchuhs
 Monsters/Monster_clamble
+Monsters/Monster_ziggurab
 Monsters/Monster_shellbeat
 Monsters/Monster_cranile Vortex=2
 Monsters/Monster_synthfly Vortex=1
@@ -427,6 +428,9 @@ Monsters/Monster_handmond_rare
 Monsters/Monster_whimstlop_rare
 Monsters/Monster_oaktopus_rare diamonds=200
 Monsters/Monster_clamble_rare
+Monsters/Monster_cybop_rare
+Monsters/Monster_denchuhs_rare
+Monsters/Monster_ziggurab_rare
 Monsters/Monster_boskus_rare
 Monsters/Monster_synthfly_rare Vortex=2
 Monsters/Monster_cranile_rare Vortex=4
