@@ -431,6 +431,7 @@ Monsters/Monster_wheezel_rock_bio=Use some resources to carve and polish this sp
 
 Monsters/Monster_knurv=Knurv
 Monsters/Monster_knurv_bio=Over the course of its multiversal sojourns, the Fire Haven Mythical has had the opportunity to observe and partake of various cultures and civilizations. It's particularly interested in folklore, but there's one legend that has gripped its imagination from the first moment it heard it - that of the Knurv. Known by another name in its native dimension, tales relate that this 'bogeyMon' of sorts extends its elongated optic nerves to spy on others without their knowledge. On Mythical Island, it has been reimagined using dreamcraft as an enthusiastic musical performer; using its optic nerves not for spying, but for creating captivating melodies reminiscent of its Mythical creator.
+Monsters/Monster_knurv_awake_bio=<ref>Monsters/Monster_knurv_bio
 
 Monsters/Monster_knurv_rock=Knurv Rock
 Monsters/Monster_knurv_rock_bio=Use some resources to carve and polish this special Hummatite rock, and form it into a Dreamythical from dreams long forgotten.
