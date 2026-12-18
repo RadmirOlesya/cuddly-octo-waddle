@@ -614,6 +614,8 @@ Monsters/Monster_knucklehead_meduza_bio=Ded knuckles bio
 
 Monsters/Monster_schmoochle=Schmoochle
 Monsters/Monster_schmoochle_bio=Schmoochle bio
+Monsters/Monster_schmoochle_rare=Rare Schmoochle
+Monsters/Monster_schmoochle_rare_bio=Rare Schmoochle bio
 
 Monsters/Monster_punkleton=Punkleton
 Monsters/Monster_punkleton_bio=BOO! Grown punkletons lean more heavily into the Trick of Trick-or-Treat, loving to deal out spooky surprises for any visitors who come around. But beware, for there's a reason Punkleton's tricks are unforgettable...
