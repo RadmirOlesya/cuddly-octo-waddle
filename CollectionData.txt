@@ -152,6 +152,7 @@ Monsters/Monster_banjaw_rare
 Monsters/Monster_gloptic
 Monsters/Monster_sakurra
 Monsters/Monster_schmoochle
+Monsters/Monster_schmoochle_rare
 Monsters/Monster_plixie
 Monsters/Monster_reebro
 Monsters/Monster_reebro_rare
