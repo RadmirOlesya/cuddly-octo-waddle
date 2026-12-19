@@ -44,6 +44,12 @@ Monsters/Monster_phangler_rare
 Monsters/Monster_likho_rare
 Monsters/Monster_dandidoo_rare
 -
+monster_replacement:
+Monsters/Monster_floodbud
+Monsters/Monster_floodbud_rare
+Monsters/Monster_tannout
+Monsters/Monster_tannout_rare
+-
 decorations:
 Decoration/Decoration_test
 Decoration/Decoration_test1
