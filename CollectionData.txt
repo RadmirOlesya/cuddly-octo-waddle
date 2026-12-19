@@ -1,9 +1,9 @@
 
 EM:
 Monsters/Monster_toejammer
-Monsters/Monster_floodbud
+Monsters/Monster_floodbud_undof
 Monsters/Monster_toejammer_rare
-Monsters/Monster_floodbud_rare
+Monsters/Monster_floodbud_rare_undof
 Monsters/Monster_potbelly
 Monsters/Monster_tweedle
 Monsters/Monster_flootfly
@@ -27,9 +27,9 @@ Monsters/Monster_banno_rare
 Monsters/Monster_stoopa
 Monsters/Monster_bridgit
 Monsters/Monster_phangler
-Monsters/Monster_tannout
+Monsters/Monster_tannout_undof
 Monsters/Monster_phangler_rare
-Monsters/Monster_tannout_rare
+Monsters/Monster_tannout_rare_undof
 Monsters/Monster_frondley
 Monsters/Monster_maulch
 Monsters/Special/Monster_melochness
