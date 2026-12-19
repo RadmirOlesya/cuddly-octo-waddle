@@ -45,10 +45,10 @@ Monsters/Monster_likho_rare
 Monsters/Monster_dandidoo_rare
 -
 monster_replacement:
-Monsters/Monster_floodbud
-Monsters/Monster_floodbud_rare
-Monsters/Monster_tannout
-Monsters/Monster_tannout_rare
+Monsters/Monster_floodbud_undof
+Monsters/Monster_floodbud_rare_undof
+Monsters/Monster_tannout_undof
+Monsters/Monster_tannout_rare_undof
 -
 decorations:
 Decoration/Decoration_test
