@@ -1186,7 +1186,10 @@ Structures/Structure_crafter
 Structures/Structure_bakery
 -
 deco_paths:
-EM_path1
+GM_path1
+GM_path2
+GM_path3
+GM_path4
 -
 deco_trees:
 Decoration/Decoration_test
