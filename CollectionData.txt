@@ -5,6 +5,7 @@ Monsters/Monster_floodbud_undof
 Monsters/Monster_toejammer_rare
 Monsters/Monster_floodbud_rare_undof
 Monsters/Monster_potbelly
+Monsters/Monster_potbelly_rare
 Monsters/Monster_tweedle
 Monsters/Monster_flootfly
 Monsters/Monster_oaktopus
