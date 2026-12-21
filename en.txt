@@ -819,6 +819,11 @@ EM_path6_bio=These shavings off a Bihrrc tree have been left here for a while. S
 EM_path7=Overgrown Bubblerite Path
 EM_path7_bio=Over the long span of time since this path was last taken care of, the moss has grown all over, to the point where it’s hard to tell what color it ever originally was.
 
+GM_path1=Rainbow Path
+GM_path2=Bubbly Path
+GM_path3=Watery Moss
+GM_path4=Platformy
+
 Candy_path1=Cookie Path
 Candy_path2=Chokkolit Path
 Candy_path3=White Chokkolit Path
