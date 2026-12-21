@@ -316,6 +316,11 @@ EM_path5 coins=175 0 0
 EM_path6 coins=175 0 0
 EM_path7 coins=175 0 0
 
+GM_path1 coins=500 0 0
+GM_path2 coins=500 0 0
+GM_path3 coins=500 0 0
+GM_path4 coins=500 0 0
+
 Organ_path1 coins=500 0 0
 Organ_path2 coins=500 0 0
 Organ_path3 coins=850 0 0
