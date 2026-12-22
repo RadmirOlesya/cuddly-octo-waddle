@@ -122,8 +122,11 @@ Monsters/Monster_reedling
 temmie:
 Monsters/Monster_mammott
 Monsters/Monster_toejammer
+Monsters/Monster_toejammer_rare
 Monsters/Monster_spunge
+Monsters/Monster_spunge_rare
 Monsters/Monster_schmoochle
+Monsters/Monster_schmoochle_rare
 ;
 Organs:
 Monsters/Monster_handmond
