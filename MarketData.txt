@@ -1051,6 +1051,7 @@ Monsters/Monster_spurrit Vortex=10
 -
 monster_rares:
 Monsters/Monster_quibble_rare
+Monsters/Monster_oaktopus_rare diamonds=800
 -
 decorations:
 Decoration/Decoration_test
@@ -1432,6 +1433,15 @@ Monsters/Monster_bowgart
 Monsters/Monster_maw
 Monsters/Monster_potbelly
 Monsters/Monster_varrow
+-
+monster_rares:
+Monsters/Monster_toejammer_rare
+Monsters/Monster_potbelly_rare
+Monsters/Monster_shellbeat_rare
+-
+monster_replacement:
+Monsters/Monster_floodbud_undof
+Monsters/Monster_floodbud_rare_undof
 -
 decorations:
 Decoration/Decoration_test
