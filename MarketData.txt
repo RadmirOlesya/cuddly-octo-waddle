@@ -526,6 +526,15 @@ Monsters/Monster_toejammer
 Monsters/Monster_spunge
 Monsters/Monster_schmoochle
 -
+monster_rares:
+Monsters/Monster_toejammer_rare
+Monsters/Monster_spunge_rare
+Monsters/Monster_schmoochle_rare
+-
+monster_replacement:
+Monsters/Monster_floodbud_undof
+Monsters/Monster_floodbud_rare_undof
+-
 decorations:
 Decoration/Decoration_test
 Decoration/Decoration_test1
