@@ -310,10 +310,15 @@ MG:
 Monsters/Monster_krillby_dof
 Monsters/Monster_mammott
 Monsters/Monster_toejammer
+Monsters/Monster_toejammer_rare
+Monsters/Monster_floodbud_undof
+Monsters/Monster_floodbud_rare_undof
 Monsters/Monster_shellbeat
+Monsters/Monster_shellbeat_rare
 Monsters/Monster_gecho
 Monsters/Monster_furcorn
 Monsters/Monster_bowgart
 Monsters/Monster_maw
 Monsters/Monster_potbelly
+Monsters/Monster_potbelly_rare
 Monsters/Monster_varrow
