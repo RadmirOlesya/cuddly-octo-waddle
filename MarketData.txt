@@ -615,6 +615,7 @@ Meduza
 monsters:
 Monsters/Monster_mammott_meduza
 Monsters/Monster_noggin_meduza
+Monsters/Monster_shrubb
 Monsters/Monster_theremind_meduza
 Monsters/Monster_maw_meduza
 Monsters/Monster_knucklehead_meduza
@@ -1169,7 +1170,11 @@ Monsters/Monster_quibbleGM
 Monsters/Monster_tabicrab
 Monsters/Monster_tweedleGM
 Monsters/Monster_fwogGM
+Monsters/Monster_pummelGM
 Monsters/Monster_nogginGM
+-
+monster_rares:
+Monsters/Monster_olga_rare
 -
 decorations:
 Decoration/Decoration_test
