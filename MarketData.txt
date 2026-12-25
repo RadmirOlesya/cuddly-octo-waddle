@@ -200,6 +200,8 @@ Monsters/Monster_torrt
 Monsters/Monster_loodvigg
 Monsters/Monster_hornacle
 Monsters/Monster_syncopite
+Monsters/Monster_misikiano
+Monsters/Monster_terraurus
 Monsters/Monster_galvana
 Monsters/Monster_blasoom
 Monsters/Monster_glaishur
