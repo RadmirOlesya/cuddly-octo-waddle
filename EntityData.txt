@@ -8,6 +8,7 @@ Monsters/Monster_wadee diamonds=75 water@faerie 36000 20 coins=1@80@coins=150 Ma
 Monsters/Monster_choral diamonds=100 water@plant@faerie 46800 30 coins=1@72@coins=200 Magical choral,choral 6 0
 Monsters/Monster_likho diamonds=75 plant@faerie 36000 20 coins=1@80@coins=150 Magical likho,likho 6 0
 Monsters/Monster_oaktopus diamonds=50 water@plant 28800 15 coins=1@80@coins=90 Natural oaktopus,oaktopus 4 0
+Monsters/Monster_shrubb diamonds=50 water@earth 28800 15 coins=1@89@coins=90 Natural shrubb,shrubb 4 0
 Monsters/Monster_quibble diamonds=50 water@air 28800 15 coins=1@80@coins=90 Natural quibble,quibble 4 0
 Monsters/Monster_spunge diamonds=90 water@air@plant 43200 25 coins=1@72@coins=260 Natural spunge,spunge 4 0
 Monsters/Monster_dulsylvan diamonds=100 air@plant@faerie 46800 30 coins=1@72@coins=260 Magical dulsylvan,dulsylvan 6 0
@@ -41,10 +42,12 @@ Monsters/Monster_denchuhs_rare diamonds=240 water@bone 36000 20 coins=1@80@coins
 Monsters/Monster_pango diamonds=40 air@cold 28800 15 coins=1@80@coins=90 Natural pango,pango 4 0
 
 Monsters/Monster_olga diamonds=1000 water-g 72000 30 coins=2@80@coins=180 Gamma olga,olga 0 0
+Monsters/Monster_olga_rare diamonds=2000 water-g 72000 30 coins=2@80@coins=180 Gamma olga_rare,olga_rare 0 0
 Monsters/Monster_potbellyGM diamonds=1000 water-g 72000 30 coins=2@80@coins=180 Gamma potbellyGM,potbellyGM 0 0
 Monsters/Monster_quibbleGM diamonds=2000 water-g 72000 30 coins=2@80@coins=180 Gamma potbellyGM,potbellyGM 0 0
 Monsters/Monster_fwogGM diamonds=2000 water-g 72000 30 coins=2@80@coins=180 Gamma fwogGM,fwogGM 0 0
 Monsters/Monster_tweedleGM diamonds=1000 water-g 72000 30 coins=2@80@coins=180 Gamma tweedleGM,tweedleGM 0 0
+Monsters/Monster_pummelGM diamonds=3000 water-g 72000 30 coins=2@80@coins=180 Gamma pummelGM,pummelGM 0 0
 Monsters/Monster_nogginGM diamonds=1000 water-g 72000 30 coins=2@80@coins=180 Gamma nogginGM,nogginGM 0 0
 
 Monsters/Monster_mammott coins=400 cold 300 5 coins=1@120@coins=60 Natural mammott,mammott 0 0
