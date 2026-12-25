@@ -111,6 +111,8 @@ Monsters/Monster_dandidoo=Dandidoo
 Monsters/Monster_dandidoo_bio=As the warm flows of the ocean carry oysters around the deeps, a gentle breeze carries Dandidoo across the monster world. Their migrations rely on airflow since nature wasn't kind enough to grant them wings. They can conduct the air through their bodies to store and burst it out in a powerful stream of tuned tones and semitones. That's why their singing resembles "doo"s and "dee"s.\nTheir plant element gave them a greenish hue and afro-styled hair reminiscent of a common dandelion.
 Monsters/Monster_oaktopus=Oaktopus
 Monsters/Monster_oaktopus_bio=This amphibious hybrid of Plant and Water is comfortable in any environment. The Monster's 'roots' are actually powerful tentacles that carry the Oaktopus rapidly across landscapes, and propel it efficiently through water.
+Monsters/Monster_shrubb=Shrubb
+Monsters/Monster_shrubb_bio=Shrubb bio.
 Monsters/Monster_pango=Pango
 Monsters/Monster_pango_bio=One would not expect a monster born of Air and Cold to be flightless and perpetually chilly, however, this is the Pango's reality. The Pango must content itself with remaining on the ground and chattering, playing its part in the endless chorus.
 Monsters/Monster_maw=Maw
@@ -1378,6 +1380,8 @@ str_class_YOOL=<YOURMISSINGYOOL>
 
 Monsters/Monster_olga=Olgaropipe
 Monsters/Monster_olga_bio=Sent into the chronic void, Hyddryd's aquatic element overwhelmed all matter and reformed monsters into new identites, creating new monsters like the kind and soft Olgaropipe. Transformed, they now shimmered with luminescence, gaining the ability to manipulate water. United, they became protectors of the void, their movements echoing cosmic tides. Through liquid currents, they coordinate a mesmerizing symphony, bringing newfound equilibrium to the Gamma Water Island and the ruins of the Monster World.
+Monsters/Monster_olga_rare=Rare Olgaropipe
+Monsters/Monster_olga_rare_bio=Rare Olgaropipe bio.
 Monsters/Monster_potbellyGM=Kelpebbul
 Monsters/Monster_potbellyGM_bio=After the strange events that led to the ruins of the monster world being transferred to a realm outside of space and time, the islands we know and love were turned into Gamma Islands, their inhabitants reborn into spectacular new forms. One such example is the Kelpebbul, the reformed plant elemental, who dazzles with a dreamy demeanor and charms with the sweetest of smiles. These stone monsters have the power to imbue lifeforce into any plant, rejuvinating flora of all sorts and giving them means to vocalize. These sprouts tend to have strange and unique voices, a result of discovering their singing abilities the first time. 
 Monsters/Monster_quibbleGM=Jastanaw
