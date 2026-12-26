@@ -8,6 +8,7 @@ Monsters/Monster_potbelly
 Monsters/Monster_potbelly_rare
 Monsters/Monster_tweedle
 Monsters/Monster_flootfly
+Monsters/Monster_flootfly_rare
 Monsters/Monster_oaktopus
 Monsters/Monster_oaktopus_rare
 Monsters/Monster_dandidoo
