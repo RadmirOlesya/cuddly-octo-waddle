@@ -496,6 +496,9 @@ Monsters/Monster_toejammer_rare_bio=While the common Toe Jammer is a well known 
 Monsters/Monster_potbelly_rare=Rare Potbelly
 Monsters/Monster_potbelly_rare_bio=freiofjjhfriejhijhfopifrjh
 
+Monsters/Monster_flootfly_rare=Rare Flootfly
+Monsters/Monster_flootfly_rare_bio=fijodi
+
 Monsters/Monster_oaktopus_rare=Rare Oaktopus
 Monsters/Monster_oaktopus_rare_bio=Sporting a pair of handy appendages, Rare Oaktopus has taken up a long time dream of being a Chemist! This wooden wizard travels the realm searching for new ingredients, from the blood of a slumbering giant to the sap of a sugary paradise. Most recently, the Rare Oaktopus has discovered that if mixed in proper proportion to other ingridients, the water of a distant marsh had hallucinogenic effects when sipped; Fascinating! 
 
