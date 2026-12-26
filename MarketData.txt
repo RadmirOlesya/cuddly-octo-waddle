@@ -35,6 +35,7 @@ Monsters/Special/Monster_melochness
 monster_rares:
 Monsters/Monster_toejammer_rare
 Monsters/Monster_potbelly_rare
+Monsters/Monster_flootfly_rare
 Monsters/Monster_oaktopus_rare
 Monsters/Monster_dandidoo_rare
 Monsters/Monster_quibble_rare
