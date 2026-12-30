@@ -319,8 +319,8 @@ Monsters/Monster_banjaw_bio=Banjaw's principle tendon is 37 times stretchier tha
 Monsters/Monster_banjaw_rare=Rare Banjaw
 Monsters/Monster_banjaw_rare_bio=iouhfooehfoeuhfeoheofeueohfueh ebf wsoiuhbr eoiuge brwj bg rbu bib ib.
 
-Monsters/Monster_rozele=Rozele
-Monsters/Monster_rozele_bio=Rozele bio.
+Monsters/Monster_rozele=Rozellay
+Monsters/Monster_rozele_bio=Rozellay bio.
 
 Monsters/Monster_maxillaphone=Maxillaphone
 Monsters/Monster_maxillaphone_bio=Maxillaphone bio.
