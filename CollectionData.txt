@@ -155,6 +155,7 @@ Monsters/Monster_cranile_rare
 Monsters/Monster_rozele
 Monsters/Monster_rozele_rare
 Monsters/Monster_maxillaphone
+Monsters/Monster_maxillaphone_rare
 Monsters/Monster_synthfly
 Monsters/Monster_synthfly_rare
 Monsters/Monster_blipsqueak
