@@ -418,6 +418,7 @@ Monsters/Monster_boskus
 Monsters/Monster_cybop
 Monsters/Monster_denchuhs
 Monsters/Monster_clamble
+Monsters/Monster_yuggler
 Monsters/Monster_ziggurab
 Monsters/Monster_shellbeat
 Monsters/Monster_cranile Vortex=2
