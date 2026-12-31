@@ -165,6 +165,7 @@ Monsters/Monster_banjaw
 Monsters/Monster_banjaw_rare
 Monsters/Monster_gloptic
 Monsters/Monster_sakurra
+Monsters/Monster_sah
 Monsters/Monster_schmoochle
 Monsters/Monster_schmoochle_rare
 Monsters/Monster_plixie
