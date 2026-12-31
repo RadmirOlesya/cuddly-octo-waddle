@@ -319,6 +319,9 @@ Monsters/Monster_banjaw_bio=Banjaw's principle tendon is 37 times stretchier tha
 Monsters/Monster_banjaw_rare=Rare Banjaw
 Monsters/Monster_banjaw_rare_bio=iouhfooehfoeuhfeoheofeueohfueh ebf wsoiuhbr eoiuge brwj bg rbu bib ib.
 
+Monsters/Monster_yuggler=Yuggler
+Monsters/Monster_yuggler_bio=Most can only dream of being sound of mind, body, and soul as the Yuggler. The serene yogi juggles metallic orbs to create distinct dings that soothe the troubled minds in its own proprietary form of deep Med-Ding-Tation. This ritual fortifies pupils with an unshakable fortitude, undeterred by any mishap, meltdown, or misadventure!
+
 Monsters/Monster_rozele=Rozellay
 Monsters/Monster_rozele_bio=Someone would say the Rozele resembles a different monster, but even if so, it forges its own path, recycling to create new interesting percussion instruments. It also seems these world-friendly beats have attracted a special friend along! These little birds share little in common with monsters, even choosing to go by a specific name, Percival. Creating a nest in a Rozele’s blossom in a jiffy, the new life-long companion tweets along to the beat, bringing flutters of hope to all who hear them, and to the Rozele, who ends up truly content with their choices in life.
 Monsters/Monster_rozele_rare=Rare Rozellay
