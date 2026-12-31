@@ -144,6 +144,7 @@ Monsters/Monster_boskus
 Monsters/Monster_boskus_rare
 Monsters/Monster_cybop
 Monsters/Monster_cybop_rare
+Monsters/Monster_yuggler
 Monsters/Monster_clamble
 Monsters/Monster_clamble_rare
 Monsters/Monster_whimstlop
