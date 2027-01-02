@@ -420,7 +420,6 @@ Monsters/Monster_cybop
 Monsters/Monster_denchuhs
 Monsters/Monster_clamble
 Monsters/Monster_yuggler
-Monsters/Monster_yuggler_rare
 Monsters/Monster_ziggurab
 Monsters/Monster_shellbeat
 Monsters/Monster_cranile Vortex=2
@@ -451,6 +450,7 @@ Monsters/Monster_denchuhs_rare
 Monsters/Monster_rozele_rare
 Monsters/Monster_maxillaphone_rare
 Monsters/Monster_ziggurab_rare
+Monsters/Monster_yuggler_rare
 Monsters/Monster_schmoochle_rare
 Monsters/Monster_boskus_rare
 Monsters/Monster_synthfly_rare Vortex=2
