@@ -45,6 +45,7 @@ Monsters/Monster_spunge_rare
 Monsters/Monster_dulsylvan_rare
 Monsters/Monster_banno_rare
 Monsters/Monster_phangler_rare
+Monsters/Monster_stoopa_rare
 -
 monster_replacement:
 Monsters/Monster_floodbud_undof
@@ -419,6 +420,7 @@ Monsters/Monster_cybop
 Monsters/Monster_denchuhs
 Monsters/Monster_clamble
 Monsters/Monster_yuggler
+Monsters/Monster_yuggler_rare
 Monsters/Monster_ziggurab
 Monsters/Monster_shellbeat
 Monsters/Monster_cranile Vortex=2
